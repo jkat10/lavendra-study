@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LavendraTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FCFAFE</item>
+        <item name="android:colorPrimary">#8768D0</item>
+        <item name="android:colorPrimaryDark">#FCFAFE</item>
+        <item name="android:colorAccent">#E07FA8</item>
+        <item name="android:statusBarColor">#FCFAFE</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

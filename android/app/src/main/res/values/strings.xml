@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lavendra</string>
+    <string name="title_activity_main">Lavendra</string>
+    <string name="package_name">com.jotsna.lavendra</string>
+    <string name="custom_url_scheme">com.jotsna.lavendra</string>
+</resources>

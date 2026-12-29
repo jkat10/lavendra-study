@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Lavendra Design System — Tokens
+   Minimal, elegant, pastel lavender, dusty rose pink & alabaster white.
+   ========================================================================== */
+
+:root {
+  /* Palette — Pastel Surfaces */
+  --bg-canvas: #FCFAFE;
+  --bg-surface: #FFFFFF;
+  --bg-surface-soft: #F8F4FC;
+  --bg-surface-pink: #FDF3F7;
+  --bg-surface-muted: #F4EFFA;
+  --bg-sidebar: rgba(255, 255, 255, 0.86);
+  --bg-topbar: rgba(252, 250, 254, 0.84);
+  --bg-overlay: rgba(43, 36, 56, 0.28);
+
+  /* Palette — Lavender & Pink Accents */
+  --lav-50: #F7F4FD;
+  --lav-100: #EFE9FA;
+  --lav-200: #DFD3F5;
+  --lav-300: #C5B2EB;
+  --lav-400: #A58CE0;
+  --lav-500: #8768D0;
+  --lav-600: #6F51B8;
+  --lav-700: #573E96;
+
+  --pink-50: #FEF5F8;
+  --pink-100: #FCE9F1;
+  --pink-200: #F7CFE0;
+  --pink-300: #EEAFC9;
+  --pink-400: #E58CB0;
+  --pink-500: #D96F9B;
+  --pink-600: #C05683;
+
+  /* Harmonious Semantic Accents */
+  --mint-50: #F0FAF6;
+  --mint-100: #DCF2E9;
+  --mint-500: #4FA385;
+  --mint-600: #3D846A;
+
+  --amber-50: #FEF7EE;
+  --amber-100: #FCEBD5;
+  --amber-500: #D28B44;
+  --amber-600: #B27030;
+
+  --rose-50: #FEF2F4;
+  --rose-100: #FDE2E7;
+  --rose-500: #D45D72;
+  --rose-600: #B8475C;
+
+  /* Neutrals — Deep Plum-Slate Ink for High Readability */
+  --ink-900: #2A2238;
+  --ink-700: #4D435E;
+  --ink-500: #756B87;
+  --ink-400: #998FAF;
+  --ink-300: #BDB4CC;
+
+  /* Borders */
+  --border-subtle: #F0EAF7;
+  --border-default: #E6DCF2;
+  --border-strong: #D4C6E6;
+  --border-pink: #F5DCE7;
+
+  /* Gradients (soft, airy, tactile) */
+  --grad-accent: linear-gradient(135deg, #9678DB 0%, #E082AA 100%);
+  --grad-accent-soft: linear-gradient(135deg, #F3EEFC 0%, #FDF0F5 100%);
+  --grad-lavender: linear-gradient(135deg, #F5F1FD 0%, #EBE3FA 100%);
+  --grad-pink: linear-gradient(135deg, #FEF5F9 0%, #FBE8F0 100%);
+  --grad-canvas:
+    radial-gradient(ellipse 65% 50% at 8% 0%, rgba(226, 212, 249, 0.42), transparent 62%),
+    radial-gradient(ellipse 55% 45% at 96% 12%, rgba(251, 223, 236, 0.42), transparent 60%),
+    radial-gradient(ellipse 50% 45% at 82% 95%, rgba(235, 224, 252, 0.30), transparent 60%),
+    #FCFAFE;
+
+  /* Shadows — Delicate Lavender-Tinted Depth */
+  --shadow-xs: 0 1px 2px rgba(68, 49, 102, 0.04);
+  --shadow-sm: 0 4px 14px -4px rgba(84, 60, 128, 0.08), 0 1px 3px rgba(84, 60, 128, 0.04);
+  --shadow-md: 0 10px 30px -10px rgba(84, 60, 128, 0.12), 0 2px 6px rgba(84, 60, 128, 0.04);
+  --shadow-lg: 0 22px 48px -16px rgba(68, 49, 102, 0.18), 0 4px 14px rgba(68, 49, 102, 0.06);
+  --shadow-btn: 0 6px 18px -6px rgba(135, 104, 208, 0.45);
+  --shadow-pink-btn: 0 6px 18px -6px rgba(217, 111, 155, 0.45);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Spacing & Layout */
+  --sidebar-width: 248px;
+  --topbar-height: 68px;
+  --bottom-nav-height: 66px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast: 150ms;
+  --t-base: 220ms;
+  --t-slow: 360ms;
+}

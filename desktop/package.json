@@ -1,0 +1,38 @@
+{
+  "name": "lavendra-desktop",
+  "productName": "Lavendra",
+  "version": "1.0.0",
+  "description": "Lavendra Study Manager — Serene study app for Windows laptops",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "com.jotsna.lavendra",
+    "productName": "Lavendra",
+    "files": [
+      "main.js",
+      "web/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "icon": "assets/lavendra.ico",
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Lavendra Study"
+    }
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}

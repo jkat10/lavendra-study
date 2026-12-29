@@ -1,0 +1,22 @@
+{
+  "name": "lavendra-study",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lavendra — A serene, pastel lavender & pink study management web application for competitive exam aspirants.",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "vite-plugin-singlefile": "^2.1.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/ios": "^7.6.11"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Lavendra — Study Manager",
+  "short_name": "Lavendra",
+  "description": "A serene pastel study management app for competitive exam aspirants with daily planner, 60/10 Pomodoro timer, syllabus tracker, spaced revisions, mock test tracker, MCQ practice, analytics, and streaks.",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "window-controls-overlay", "minimal-ui"],
+  "orientation": "any",
+  "theme_color": "#FCFAFE",
+  "background_color": "#FCFAFE",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "60/10 Pomodoro Timer",
+      "short_name": "Timer",
+      "description": "Start a 60-minute deep focus session",
+      "url": "./#timer",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Daily Study Planner",
+      "short_name": "Planner",
+      "description": "Plan today's study blocks",
+      "url": "./#planner",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "MCQ Practice",
+      "short_name": "MCQs",
+      "description": "Practice competitive exam MCQs",
+      "url": "./#mcq",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

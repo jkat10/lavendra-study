@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+desktop/node_modules/
+
+# Build outputs
+dist/
+desktop/dist/
+releases/
+
+# Android local / generated / signing keys (never commit secrets!)
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android-lite/build/
+*.jks
+*.keystore
+*.idsig
+*.apk
+
+# iOS local / generated
+ios/Pods/
+ios/build/
+ios/App/Pods/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
